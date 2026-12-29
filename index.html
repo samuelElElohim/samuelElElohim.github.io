@@ -411,6 +411,53 @@
   </section>
 
   <!-- 03 -->
+  <section class="project" data-accent="#c2306a" data-tint="#fae8ee">
+    <div class="wrap">
+      <div class="frame-col">
+        <div class="frame has-img">
+          <img class="shot" src="assets/img/chou-week.webp"
+               alt="Chou Scheduler week view: seven day columns with colour-coded plans, above study, to-do, workout and meal lists" />
+        </div>
+        <div class="frame-cap">Real screenshot of the app, with example data</div>
+      </div>
+      <div class="txt-col">
+        <h2 class="p-title">Chou Scheduler — Weekly Planner</h2>
+        <div class="p-meta">Solo project · JavaScript + Firebase · installable web app · 2026</div>
+        <div class="p-body">
+          <p>A cosy weekly planner I made for someone close to me. It installs on an
+            iPhone from Safari, works offline, and turns the week's meals into one
+            grocery list.</p>
+          <ul>
+            <li>Private accounts, each limited to its own data by database rules.</li>
+            <li>Daily import of a university timetable, and automatic deployment.</li>
+          </ul>
+          <div class="p-stack">
+            <span class="chip">JavaScript</span><span class="chip">PWA</span><span class="chip">Firebase Auth</span><span class="chip">Firestore</span><span class="chip">GitHub Actions</span>
+          </div>
+          <button class="details-btn" type="button">Full details</button>
+          <div class="details-data" hidden>
+            <h4>Context</h4>
+            <p>Classes, plans, meals, workouts and to-dos usually live in separate apps. <strong>This puts one person's whole week on one screen</strong>, on iPhone and desktop.</p>
+            <h4>My role: solo project</h4>
+            <p>I defined the features, reviewed each version and set the priorities. <strong>Built with Claude, which I directed</strong> rather than hand-writing every line.</p>
+            <h4>Technical highlights</h4>
+            <ul>
+              <li><strong>Offline first:</strong> a service worker keeps the app on the phone, and changes made offline are saved once it reconnects.</li>
+              <li><strong>Access control in the database:</strong> Firestore rules admit only listed accounts, and each one can read and write only its own plans.</li>
+              <li><strong>Grocery list that adds up:</strong> ingredients are parsed from free text, units converted and quantities summed across meals.</li>
+              <li><strong>Timetable import:</strong> a daily GitHub Actions job reads a university calendar feed, handling repeated, moved and cancelled classes. It only accepts the university's own addresses, over HTTPS, and keeps the private link out of the code and logs.</li>
+              <li>No front-end framework: plain JavaScript, HTML and CSS.</li>
+            </ul>
+            <h4>Outcome</h4>
+            <p><strong>Live on Firebase Hosting</strong>, with each change to the app deployed automatically from GitHub.</p>
+            <p class="note">The app and its source are private, because it holds someone's personal plans.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 -->
   <section class="project" data-accent="#3f7d4f" data-tint="#e8f0e8">
     <div class="wrap">
       <div class="frame-col">
@@ -468,7 +515,7 @@
     </div>
   </section>
 
-  <!-- 04 -->
+  <!-- 05 -->
   <section class="project" data-accent="#c8761c" data-tint="#f8efe1">
     <div class="wrap">
       <div class="frame-col">
@@ -512,7 +559,7 @@
     </div>
   </section>
 
-  <!-- 05 -->
+  <!-- 06 -->
   <section class="project" data-accent="#1f8a70" data-tint="#e6f2ee">
     <div class="wrap">
       <div class="frame-col">
@@ -552,53 +599,6 @@
             <h4>Outcome</h4>
             <p><strong>Shipped and demonstrated against the spec</strong>; deployment was out of scope. One fix I'd make: replace MD5 password hashing with <code>password_hash()</code>.</p>
             <p class="note">Source is on CY Tech's internal GitLab (not public); available on request.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 06 -->
-  <section class="project" data-accent="#c2306a" data-tint="#fae8ee">
-    <div class="wrap">
-      <div class="frame-col">
-        <div class="frame has-img">
-          <img class="shot" src="assets/img/chou-week.webp"
-               alt="Chou Scheduler week view: seven day columns with colour-coded plans, above study, to-do, workout and meal lists" />
-        </div>
-        <div class="frame-cap">Real screenshot of the app, with example data</div>
-      </div>
-      <div class="txt-col">
-        <h2 class="p-title">Chou Scheduler — Weekly Planner</h2>
-        <div class="p-meta">Solo project · JavaScript + Firebase · installable web app · 2026</div>
-        <div class="p-body">
-          <p>A cosy weekly planner I made for someone close to me. It installs on an
-            iPhone from Safari, works offline, and turns the week's meals into one
-            grocery list.</p>
-          <ul>
-            <li>Private accounts, each limited to its own data by database rules.</li>
-            <li>Daily import of a university timetable, and automatic deployment.</li>
-          </ul>
-          <div class="p-stack">
-            <span class="chip">JavaScript</span><span class="chip">PWA</span><span class="chip">Firebase Auth</span><span class="chip">Firestore</span><span class="chip">GitHub Actions</span>
-          </div>
-          <button class="details-btn" type="button">Full details</button>
-          <div class="details-data" hidden>
-            <h4>Context</h4>
-            <p>Classes, plans, meals, workouts and to-dos usually live in separate apps. <strong>This puts one person's whole week on one screen</strong>, on iPhone and desktop.</p>
-            <h4>My role: solo project</h4>
-            <p>I defined the features, reviewed each version and set the priorities. <strong>Built with Claude, which I directed</strong> rather than hand-writing every line.</p>
-            <h4>Technical highlights</h4>
-            <ul>
-              <li><strong>Offline first:</strong> a service worker keeps the app on the phone, and changes made offline are saved once it reconnects.</li>
-              <li><strong>Access control in the database:</strong> Firestore rules admit only listed accounts, and each one can read and write only its own plans.</li>
-              <li><strong>Grocery list that adds up:</strong> ingredients are parsed from free text, units converted and quantities summed across meals.</li>
-              <li><strong>Timetable import:</strong> a daily GitHub Actions job reads a university calendar feed, handling repeated, moved and cancelled classes. It only accepts the university's own addresses, over HTTPS, and keeps the private link out of the code and logs.</li>
-              <li>No front-end framework: plain JavaScript, HTML and CSS.</li>
-            </ul>
-            <h4>Outcome</h4>
-            <p><strong>Live on Firebase Hosting</strong>, with each change to the app deployed automatically from GitHub.</p>
-            <p class="note">The app and its source are private, because it holds someone's personal plans.</p>
           </div>
         </div>
       </div>
